@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-fundo: #f3f5ee;
+  --color-texto: #20362c;
+  --color-destaque: #286243;
+  --color-link: #145934;
+  --color-borda: #35744e;
+  --color-painel: #e7ede3;
+  --color-rodape-link: #e4f6e8;
+  --font-serif: Georgia, serif;
+}
+
+@layer base {
+  body {
+    @apply bg-fundo text-texto font-sans leading-[1.6];
+  }
+
+  html { scroll-behavior: smooth; }
+
+  a {
+    @apply text-link font-bold underline;
+  }
+}
